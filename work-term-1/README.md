@@ -1,13 +1,3 @@
-# Susmit Rajit | Professional ePortfolio
-
-## About Me
-
-I am a second-year Computer Science co-op student at the University of Toronto Scarborough, with an interest in software engineering, backend development and artificial intelligence.
-
-- [Resume](./Resume.docx)
-- [GitHub](https://github.com/regitting)
-- [LinkedIn](https://www.linkedin.com/in/susmit-rajit/)
-
 ## Work Term 1 — Fall 2026
 
 **Employer:** Government of Ontario  
@@ -33,7 +23,7 @@ The project reached a partial prototype stage, with the general direction receiv
 
 Through this project, I gained a better understanding of requirements analysis and professional communication. Although my previous programming experience primarily revolved around independent and academic projects, this work term introduced me to additional considerations involved in developing software within a large organization.
 
-If I were to approach this project again, I would prioritize identifying technological restrictions and requesting the necessary access earlier
+If I were to approach this project again, I would prioritize identifying technological restrictions and requesting the necessary access earlier in development. This experience is particularly relevant to my intended career in software engineering, where understanding organizational requirements is important alongside technical proficiency.
 
 ##### Proposed System Architecture
 

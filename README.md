@@ -11,7 +11,7 @@ I am a second-year Computer Science co-op student at the University of Toronto S
 ## Work Term 1 — Fall 2026
 
 **Employer:** Government of Ontario  
-**Position:** Software Developer Co-op (IT Systems & Programmer)
+**Position:** Software Developer Co-op (IT Systems & Programmer)  
 **Department:** ITOD  
 **Duration:** September–December 2026
 
